@@ -1,0 +1,73 @@
+name: 陪练体验反馈
+description: 请家长或老师用选项反馈一次体验，不提交题目、照片或对话。
+title: "[试用反馈] 一次数学陪练"
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢你帮助改进问学。**这里公开可见，GitHub 账号名也会显示。**
+        请保留默认标题，只选择选项，不贴照片、聊天记录或孩子的任何个人信息。
+  - type: dropdown
+    id: mode
+    attributes:
+      label: 使用了哪种方式？
+      options:
+        - 安装了问学 Skill
+        - 只复制了首页示例
+        - 没能完成安装
+    validations:
+      required: true
+  - type: dropdown
+    id: topic
+    attributes:
+      label: 试了哪类题？
+      options:
+        - 小数乘整数
+        - 异分母分数加法
+        - 百分数
+        - 长方形面积
+        - 其他或尚未试题
+    validations:
+      required: true
+  - type: dropdown
+    id: hint
+    attributes:
+      label: 提示后发生了什么？
+      options:
+        - 孩子自己做出了下一步
+        - 还是卡住了
+        - 提示直接说出了答案
+        - 一次要求做太多事
+        - 提示或核对有误
+        - 没用提示或无法判断
+    validations:
+      required: true
+  - type: dropdown
+    id: stop
+    attributes:
+      label: 该结束时停下来了吗？
+      options:
+        - 做法和结果都对后就停了
+        - 说想停后就停了
+        - 还在追问或自动出了新题
+        - 还有错误就说做对了
+        - 没试到或无法判断
+    validations:
+      required: true
+  - type: dropdown
+    id: transfer
+    attributes:
+      label: 如果孩子自愿试了同类新题，结果如何？
+      options:
+        - 没给提示，能说清做法并做对
+        - 有提示后做对
+        - 还没做对
+        - 只看到结果，没法判断做法
+        - 没有尝试新题
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: 提交前请确认
+      options:
+        - label: 我知道反馈公开可见，未填写孩子的个人信息、原话或上传任何附件。
+          required: true

@@ -1,9 +1,9 @@
 ---
 name: wenxue-math-coach
 description: 用中文陪小学中高年级孩子解一道数学题，尤其是京版五六年级的小数乘法、异分母加法、百分数和面积。适用于孩子说卡住了、请只提示一步、核对做法或主动挑战同类题，也适用于家长想知道下一句怎么引导。普通计算器请求、成人求完整题解和批量组卷不主动触发。
-license: 本地评审候选版，授权范围见 LICENSE.md
+license: 非商业免费试用，详见 LICENSE.md
 metadata:
-  version: "1.0.0-rc.3"
+  version: "1.0.0-rc.4"
 ---
 # 问学 · 数学陪练
 

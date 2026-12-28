@@ -1,24 +1,24 @@
-# 问学数学陪练授权方案 · 评审稿
+# 问学数学陪练 Skill 非商业试用许可
 
-**状态为本地评审，尚未向公众授予许可。** 本文件记录拟采用的条款，不能据此发布、转售或分发当前候选包。以下条款仅在有权许可者另行明确标为生效的版本中适用。依法不需要许可的使用不受本文件限制。
+**适用版本为 1.0.0-rc.4 公开测试版。** 由 [@wenxueaigege](https://github.com/wenxueaigege) 在[问学 Skill 仓库](https://github.com/wenxueaigege/wenxue-math-coach)发布。自本版公开之日起生效。仅适用于发布者有权许可的本版教学文字、程序、配置、示例、练习编排及随附文档。以往评审稿不适用。
 
-## 一、教学文字
+## 可免费做的事
 
-拟对 `SKILL.md` 中的原创教学表达、`references/` 中的教学与接口说明采用 [CC BY-NC-SA 4.0 国际许可协议](https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode.zh-hans)。适用时以该协议完整法律文本为准。非商业分享应保留署名、许可说明和来源信息，标明修改，共享演绎作品时遵守相同方式共享等要求。商业使用须另获许可。程序条款不对 CC 已许可的内容增加限制。
+个人和家庭学习、无偿辅导、非商业教学与研究均可免费使用。为这些目的，您可以下载、保留副本、运行、研究和自行修改本版内容。请保留来源和本许可，在修改件中注明改动。家庭为通用 AI 助手付费，本身不影响家庭的非商业试用资格。
 
-## 二、程序与配置的拟议非商业许可
+欢迎分享项目链接，让其他家庭从原仓库下载。GitHub 服务条款下的浏览、派生仓库等权利，以及依法无需许可即可进行的使用，均不受本许可限制。
 
-拟适用于 `scripts/` 下的 Python 文件和 `agents/openai.yaml`。该许可为问学项目自拟，含用途限制，不属于 OSI 定义的开源许可。
+## 需要单独书面许可的事
 
-1. **授权。** 在遵守下列条件时，权利人允许任何人免费、非独占地为非商业目的运行、复制、研究、修改及分享上述程序与配置。允许在个人或家庭学习、无偿辅导和无商业目的的教学研究中使用。家庭自行付费购买通用 AI 工具来运行本技能，本身不构成家庭将本程序商业化。
-2. **分享与修改。** 分享原件或修改件时，保留已有版权和来源说明，附上本许可全文，并显著标明改动及日期。修改后的相关程序与配置继续按本许可分享。不得将修改版描述为官方版本或声称获得背书。
-3. **另行授权。** 以获取商业利益或金钱报酬为主要目的的使用需要事先另行取得书面许可。包括出售程序或修改版、把它捆绑进付费资料包、嵌入收费应用或会员课程、向客户提供收费托管服务，以及将程序作为收费辅导服务的组成部分。对授权范围有疑问的使用，先向权利人说明具体场景。
-4. **责任与终止。** 程序按现状提供。在适用法律允许的限度内，权利人不保证其无误、适于特定用途或能改善学习成绩。违反本程序许可时，其授予的权利终止。其他独立许可或法定权利不受影响。
+- 用于商业目的，包括转售、打包销售、嵌入收费应用或会员课程、提供收费辅导或托管服务。
+- 在上述授权之外对外分发本版内容或修改版。
 
-## 三、保留事项
+本许可不授权以“问学”或“WenXue”作为他人产品的品牌、标识或官方背书。合理说明来源不受影响。数学事实、通用解法和独立创作不因本许可受到额外限制。未明确授予的权利由相应权利人保留。
 
-未授予使用“问学”“WenXue”作为他人产品品牌、标识或官方背书的权利。合理的来源标注不受影响。本技能不包含任何模型权重、模型账户、品牌图片、学生档案或托管服务。宿主和模型各有使用条件。
+## 使用边界
 
----
+本版按现状提供，不含模型、账号或托管服务。模型和平台各有使用条件。请由成年人核对关键步骤。在法律允许的范围内，发布者不保证输出无误或具有特定学习效果。违反本许可时，本许可授予的权利终止。
 
-**English status notice.** Local review draft only. No public license has been granted for this candidate. The planned terms distinguish educational text (CC BY-NC-SA 4.0) from software and configuration (a separate noncommercial license). Commercial integration would require separate permission. No branding rights are included.
+## English summary
+
+Version 1.0.0-rc.4 is free to download, run, study and modify for personal and family learning, unpaid tutoring, and noncommercial teaching and research. Keep the source credit and license, and mark changes. Share the repository link. Commercial use and redistribution beyond these terms require separate written permission. GitHub platform rights and statutory exceptions remain unaffected. No branding rights, model access or learning outcomes are guaranteed. The Chinese terms above govern.
