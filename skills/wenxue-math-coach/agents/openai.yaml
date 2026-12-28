@@ -1,0 +1,4 @@
+interface:
+  display_name: "问学 · 数学陪练"
+  short_description: "中文小学数学陪练，卡住只提示一步，结果和方法核清就停"
+  default_prompt: "请用 $wenxue-math-coach 陪我想一想 0.35×5，先别告诉我答案。"
